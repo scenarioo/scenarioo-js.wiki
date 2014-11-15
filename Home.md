@@ -1,9 +1,6 @@
-# scenarioo-js WIKI
+# Scenarioo API for JavaScript with WebDriverJS and Jasmine
 
-scenarioo-js is a subproject of https://github.com/scenarioo/scenarioo
+The Scenarioo API for JavaScript with WebDriverJS and Jasmine lets you generate documentation that can be displayed in the Scenarioo web application.
 
-Scenarioo is documented in following WIKI for all subprojects:
-https://github.com/scenarioo/scenarioo/wiki
-
-More information about using scenarioo-js:
-https://github.com/scenarioo/scenarioo/wiki/scenarioo-js
+* [How to use the JavaScript Scenarioo API](How-to-use-the-JavaScript-Scenarioo-API)
+* [General Information about Scenarioo](https://github.com/scenarioo/scenarioo/wiki)
