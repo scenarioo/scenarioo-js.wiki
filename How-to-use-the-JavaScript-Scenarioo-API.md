@@ -1,34 +1,14 @@
-**scenarioo-js ist still beta. Work is in progress.**
 
-The scenarioo JavaScript API helps you to produce user scenario documentation out of your protractor e2e tests. Implemented as a Jasmine Reporter it integrates nicely into your existing GUI testing process.
+The scenarioo JavaScript API helps you to produce user scenario documentation out of your WebDriverJS e2e tests. Implemented as a Jasmine Reporter it integrates nicely into your existing GUI testing process.
 
-### How to use scenarioo-js in your protractor e2e tests
+### How to use scenarioo-js in your e2e tests
 
-1. Add scenarioo-js as dev dependency to your package.json
+1. Add scenarioo-js and jasmine-reporters as dev dependency to your package.json
 
 ```
 npm install --save-dev scenarioo-js jasmine-reporters
 ``` 
-
- ```javascript
- {
-    "name": "mySuperWebapp",
-    "version": "0.0.0",
-    "dependencies": {},
-    "devDependencies": {
-        "grunt": "~0.4.1",
-        "protractor": "~0.14.0",
- .
- .
- .
-        "scenarioo-js": "~0.1.6"
-        "jasmine-reporters": "^1.0.1"
-    },
-    "engines": {
-        "node": ">=0.8.0"
-    }
- }
- ```
+ 
 2. Run npm install
 
 3. Configure scenarioo-js
@@ -91,7 +71,7 @@ npm install --save-dev scenarioo-js jasmine-reporters
 
 3. Run the tests
  ```
- grunt nodeunit
+ gulp
  ```
 
  
