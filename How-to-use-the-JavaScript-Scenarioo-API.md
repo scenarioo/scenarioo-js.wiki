@@ -33,6 +33,8 @@ npm install --save-dev scenarioo-js jasmine-reporters
     },
  ```
 
+  It is crucial that `require('jasmine-reporters');` is executed before `var scenarioo = require('scenarioo-js');`.
+
 4. In your protractor/jasmine specs
 
  ```javascript
