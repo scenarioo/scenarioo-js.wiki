@@ -1,5 +1,5 @@
 
-The scenarioo JavaScript API helps you to produce user scenario documentation out of your WebDriverJS e2e tests. Implemented as a Jasmine Reporter it integrates nicely into your existing GUI testing process.
+The Scenarioo Writer Library for Javascript helps you to produce scenarioo documentation out of your WebDriverJS e2e tests. Implemented as a Jasmine Reporter it integrates nicely into your existing GUI testing process.
 
 ### How to use scenarioo-js in your e2e tests
 
