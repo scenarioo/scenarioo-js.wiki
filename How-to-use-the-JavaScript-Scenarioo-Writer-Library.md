@@ -18,15 +18,6 @@ npm install --save-dev scenarioo-js jasmine-reporters
  Enable recording by adding the scenarioo jasmine reporter in your protractor config file
 
  ```javascript
- var scenarioo = require('scenarioo-js');
-
- exports.config = {
- .
- .
- .
- ```
- and 
- ```javascript
     onPrepare: function () {
         require('jasmine-reporters');
         var scenarioo = require('scenarioo-js');
@@ -71,16 +62,7 @@ npm install --save-dev scenarioo-js jasmine-reporters@2.0.0
 3. Configure scenarioo-js
 
  Enable recording by adding the scenarioo jasmine reporter in your protractor config file
-
- ```javascript
- var scenarioo = require('scenarioo-js');
-
- exports.config = {
- .
- .
- .
- ```
- and 
+ 
  ```javascript
     onPrepare: function () {
         require('jasmine-reporters');
