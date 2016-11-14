@@ -1,3 +1,6 @@
+**Old outdated content: this has been migrated to markdown files in the `docs` folder of this repo!**
+
+
 # Publish a new Release of the API
 
 * Draft the release notes on GitHub (https://github.com/scenarioo/scenarioo-js/releases)
