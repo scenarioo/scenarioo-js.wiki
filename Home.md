@@ -4,4 +4,4 @@ The Scenarioo Writer Library for JavaScript with WebDriverJS and Jasmine lets yo
 
 * [How to use the JavaScript Scenarioo Writer Library](How-to-use-the-JavaScript-Scenarioo-Writer-Library)
 * [Maintainer Information](Maintainer Information)
-* [General Information about Scenarioo](https://github.com/scenarioo/scenarioo)
+* [General Information about Scenarioo](https://github.com/scenarioo/scenarioo/blob/develop/docs/README.md)
