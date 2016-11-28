@@ -5,5 +5,5 @@ The Scenarioo Writer Library for JavaScript with Protractor (or pure WebDriverJS
 For more information please refer to following resources:
 
 * [Scenarioo JS Documentation](https://github.com/scenarioo/scenarioo-js/blob/develop/docs/README.md)
-* [General Scenarioo Documentation](https://github.com/scenarioo/scenarioo/develop/docs/README.md)
+* [General Scenarioo Documentation](https://github.com/scenarioo/scenarioo/blob/develop/docs/README.md)
 * [Scenarioo Webpage](http://www.scenarioo.org)
