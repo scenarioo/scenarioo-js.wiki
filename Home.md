@@ -1,6 +1,6 @@
 # Scenarioo Writer Library for JavaScript
 
-The Scenarioo Writer Library for JavaScript with Protractor (or pure WebDriverJS) and Jasmine lets you generate documentation that can be displayed in the Scenarioo Viewer web application.
+**Caution: We do not use Wikis anymore! Please do not link here or add content here anymore.**
 
 For more information please refer to following resources:
 
